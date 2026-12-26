@@ -1,11 +1,11 @@
-"""The Mid-Air Egg Catch: an octopus chef runs a ramen kitchen."""
+"""The Mid-Air Egg Catch: one octopus chef, eight busy arms."""
 
 # An octopus chef wearing a headband runs a busy ramen kitchen.
 # One arm catches a falling egg in mid-air above the counter.
 # Another arm lifts fresh noodles high from the steaming pot.
 # Other arms stir the broth, chop scallions, and pour soup.
 # They also wipe a spill, ring the service bell, and serve a bowl.
-# Steam curls through the warm light of the small ramen shop.
+# Steam curls through the warm lantern light of the ramen shop.
 # The finished square picture is embedded below as base64 text.
 # Running this script writes the exact image bytes to disk.
 # The default destination is /output/entry.png for judging.
